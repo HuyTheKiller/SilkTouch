@@ -29,7 +29,7 @@ function Controller:update_axis(dt)
 end
 
 local mousepressed_ref = love.mousepressed
-function love.mousepressed(x, y, button, touch)
+function love.mousepressed(x, y, button, touch) -- Bruh, I didn't realize Glossary also patches from this line ;-;
     if button == 1 and G.CONTROLLER.pending_double_click then
         G.CONTROLLER.pending_double_click = nil
         button = 2
